@@ -26,7 +26,7 @@ h1{font-size:clamp(48px,7vw,88px);line-height:.98;letter-spacing:-.055em;margin:
 }
 
 .timeline-item + .timeline-item{
-  margin-top:60px;
+  margin-top:80px;
 }
 .timeline-dot{position:absolute;left:-38px;top:4px;width:11px;height:11px;border-radius:50%;background:var(--green);box-shadow:0 0 0 6px var(--bg)}.timeline-item h2{margin:9px 0 2px;font-size:28px}.muted{color:var(--muted)}.timeline-item ul{margin:24px 0;padding-left:18px;color:var(--muted)}.timeline-item li{margin:8px 0}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}.tags span{font:10px "JetBrains Mono";color:#9bb0a6;border:1px solid var(--line);padding:5px 8px;border-radius:5px}
 .projects-head{display:flex;justify-content:space-between;gap:30px;align-items:end}.projects-head p{color:var(--muted);max-width:390px}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:48px}.project-card{border:1px solid var(--line);padding:28px;background:rgba(255,255,255,.015);display:flex;gap:22px;min-height:245px}.project-card.featured{grid-row:span 2;min-height:505px}.project-number{font:700 14px "JetBrains Mono";color:var(--green)}.project-type{font-size:10px;color:#688075;margin-bottom:10px}.project-card h3{font-size:28px;margin-bottom:13px}.project-card p{max-width:520px}.education-card{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);padding:36px;background:var(--panel)}.education-card h2{font-size:30px;margin:7px 0}.edu-badge{border:1px solid var(--green);padding:18px;text-align:center;color:var(--green);font:700 11px/1.5 "JetBrains Mono"}
