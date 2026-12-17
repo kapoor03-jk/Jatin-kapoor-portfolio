@@ -22,7 +22,7 @@ h1{font-size:clamp(48px,7vw,88px);line-height:.98;letter-spacing:-.055em;margin:
 .timeline{border-left:1px solid var(--line);padding-left:32px;max-width:850px}
 .timeline-item{
   position:relative;
-  margin-bottom:55px;
+  margin-bottom:80px;
 }
 
 .timeline-item:last-child{
